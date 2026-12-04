@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+/* THE MAIN WEBSITE PAGE */
+    *{
+        padding: 0;
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+/* TOP NAVIGATION */
+    header{
+        background-color: gainsboro;
+        color: black;
+        display: flex;
+        padding: 1%;
+        align-items: center;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        border-bottom: 2px solid;
+    }
+    .nav{
+        width: 60%;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+    }
+    .nav a{
+        text-decoration: none;
+        color: black;
+        margin: 1.5%;
+    }
+    .account{
+        background-color: silver;
+        color: black;
+        text-decoration: none;
+        padding: .6%;
+        width: 7%;
+        display: flex;
+        justify-content: center;
+        border-radius: 20px;
+        transition: ease-in-out;
+        transition: .5s;  
+        border: 2px solid;
+        margin-right: 5%;
+    }
+    .account:hover{
+        background-color: white;
+        color: black;
+        border: 2px solid;
+    }
+    .macbookneo{
+        border: 2px solid;
+        background-color: gainsboro;
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        align-self: center;
+        margin-top: 10%;
+        padding: 1.5%;
+        border-radius: 20px;
+        position: absolute;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .macbookneo a{
+        color: black;
+        display: flex;
+        justify-self: center;
+        margin-top: 5%;
+        text-decoration: none;
+        background-color: silver;
+        padding: 2%;
+        width: 30%;
+        justify-content: center;
+        border-radius: 20px;
+        border: black 2px solid;
+        transition: ease-in-out;
+        transition: .5s;
+    }
+    .macbookneo a:hover{
+        background-color: white;
+        color: black;
+        border: 2px solid;
+    }
+    img{
+        width: 70%;
+        display: flex;
+        justify-self: center;
+        align-self: center;
+    }
+     .bottomnav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: gainsboro;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 18px 0;
+    z-index: 1000;
+    display: none;
+}
+
+.bottomnav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+body {
+    padding-bottom: 65px;
+}
+
+    @media (max-width: 800px)  {
+        .account{
+            width: 20%;
+        }
+        .nav{
+            display: none;
+        }
+        .bottomnav{
+            display: block;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: gainsboro;
+            border-top: 2px solid;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 18px 0;
+            z-index: 1000;
+        }
+        .bottomnav a{
+            color: black;
+        }
+    }
+    @media (max-width: 450px) {
+        .account{
+            width: 30% ;
+        }
+    }
+</style>
+<body>
+    <header>
+        <div class="logo">💻💻NOTAPPLE</div>
+
+        <div class="nav">
+            <a style="color: orangered;" href="HOME.html">HOME</a>
+            <a href="PRODUCT.html">PRODUCT</a>
+            <a href="ABOUTUS.html">ABOUT US</a>
+        </div>
+            <a class="account" href="ACCOUNT.html">ACCOUNT</a>
+    </header>
+
+    <div class="macbookneo">
+        <img src="Macbookneo-transparent.png" alt="">
+        <p> <b>💻Meet the MacBook Neo!</b>
+                <br>
+                Sleek, stylish and built for everyday productivity. Whether you're studying, working, browsing or creating, the MacBook Neo brings performance and convenience together in one beautiful device.
+                <br>
+            ✨ Upgrade your everyday experience.
+           <b> **MacBook Neo — Work smarter. Create more. Go further.** 🚀</b>
+
+            <a href="PRODUCT.html">Get One</a>
+        </p>
+    </div>
+
+    <div class="bottomnav">
+            <a style="color: orangered;" href="HOME.html">HOME</a>
+            <a href="PRODUCT.html">PRODUCT</a>
+            <a href="ABOUTUS.html">ABOUT US</a>
+        </div>
+</body>
+</html>
