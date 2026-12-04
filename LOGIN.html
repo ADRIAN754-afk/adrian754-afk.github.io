@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     *{
+        padding: 0;
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+/* TOP NAVIGATION */
+    header{
+        background-color: gainsboro;
+        color: black;
+        display: flex;
+        padding: 1%;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 2px solid;
+    }
+    .nav{
+        width: 60%;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        color: black;
+    }
+    .nav a{
+        text-decoration: none;
+        color: black;
+        margin: 1.5%;
+    }
+    .account{
+        background-color: silver;
+        color: black;
+        text-decoration: none;
+        padding: .6%;
+        width: 7%;
+        display: flex;
+        justify-content: center;
+        border-radius: 20px;
+        transition: ease-in-out;
+        transition: .5s;  
+        border: 2px solid;
+        margin-right: 5%;
+    }
+    .account:hover{
+        background-color: silver;
+        color: black;
+    }
+    .signin{
+        width: 40%;
+        border: 2px solid;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 1%;
+        border-radius: 20px;
+    }
+    b{
+        margin-bottom: 4%;
+    }
+    form{
+        width: 80%;
+    }
+    input{
+        padding: 5%;
+        border-radius: 20px;
+        width: 100%;
+        margin-top: 6%;
+        border: 1px solid;
+        background-color: gainsboro;
+         display: flex;
+        align-self: center;
+        justify-self: center;
+    }
+    p{
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        margin-top: 10%;
+    }
+    .signin a{
+        background-color: silver;
+        text-decoration: none;
+        color: black;
+        width: 90%;
+        display: flex;
+        padding: 3%;
+        justify-content: center;
+        justify-self: center;
+        border-radius: 20px;
+        border: 2px solid;
+        border-color: black;
+        transition: ease-in-out;
+        transition: .5s;
+        }
+    .signin a:hover{
+        border: 2px solid;
+        background-color: white;
+    }
+
+.bottomnav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 18px 0;
+    z-index: 1000;
+    display: none;
+}
+
+.bottomnav a {
+    color: grey;
+    text-decoration: none;
+    font-size: 16px;
+}
+body {
+    padding-bottom: 65px;
+}
+
+    @media (max-width: 800px)  {
+        .account{
+            width: 20%;
+        }
+        .nav{
+            display: none;
+        }
+        .bottomnav{
+            display: block;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: gainsboro;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 18px 0;
+            z-index: 1000;
+            color: black;
+            border-top: 2px solid;
+        }
+    }
+    @media (max-width: 450px) {
+        .account{
+            width: 30% ;
+        }
+    }
+</style>
+<body>
+    <header>
+        <div class="logo">💻💻NOTAPPLE</div>
+
+        <div class="nav">
+            <a href="index.html">HOME</a>
+            <a href="PRODUCT.html">PRODUCT</a>
+            <a href="ABOUTUS.html">ABOUT US</a>
+        </div>
+            <a class="account" href="ACCOUNT.html">ACCOUNT</a>
+    </header>
+
+    <div class="signin">
+        <b>LOG IN</b>
+        <form action="">
+            <input type="text" placeholder="Enter Your Username">
+            <br>
+            <input type="text" placeholder="Enter your Password">
+            <br>
+            <p>Don't have an account?</p>
+            <br>
+            <a href="SIGNIN.html">Sign in</a>
+            <br>
+            <a href="PRODUCT.html">Done</a>
+        </form>
+    </div>
+
+    <div class="bottomnav">
+            <a  href="index.html">HOME</a>
+            <a href="PRODUCT.html">PRODUCT</a>
+            <a href="ABOUTUS.html">ABOUT US</a>
+        </div>
+</body>
+</html>

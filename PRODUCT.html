@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     *{
+        padding: 0;
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+/* TOP NAVIGATION */
+    header{
+        background-color: rgba(220, 220, 220, 0.95);
+        color: black;
+        display: flex;
+        padding: 1%;
+        align-items: center;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        border-bottom: 2px solid;
+    }
+    .nav{
+        width: 60%;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+    }
+    .nav a{
+        text-decoration: none;
+        color: black;
+        margin: 1.5%;
+    }
+    .account{
+        background-color: silver;
+        color: black;
+        text-decoration: none;
+        padding: .6%;
+        width: 7%;
+        display: flex;
+        justify-content: center;
+        border-radius: 20px;
+        transition: ease-in-out;
+        transition: .5s;  
+        border: 2px solid;
+        margin-right: 5%;
+    }
+    .account:hover{
+        border: 2px solid;
+    }
+
+    /* PRODUCT SECTION */
+    .macbookneo{
+        border: 2px solid;
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        padding: 1%;
+        margin: 1%;
+        width: 90%;
+        background-color: gainsboro;
+        justify-content: center;
+        align-content: center;
+        border-radius: 20px;
+        margin-top: 10%;
+    }
+    img{
+        width: 70%;
+        height: 50%;
+        display: flex;
+        align-self: center;
+    }
+    p{
+        width: 100%;
+    }
+    .macbookneo a{
+        background-color: silver;
+        padding: 1%;
+        width: 80%;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        align-self: center;
+        justify-self: center;
+        text-decoration: none;
+        color: black;
+        border-radius: 20px;
+        border: 2px solid;
+    }
+    .iphone{
+        border: 2px solid;
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        padding: 1%;
+        margin: 1%;
+        width: 90%;
+        justify-content: center;
+        align-content: center;
+        border-radius: 20px;
+        background-color: gainsboro;
+    }
+    .iphone img{
+        width: 40%;
+        height: 50%;
+        display: flex;
+        align-self: center;
+    }
+    .iphone a{
+        background-color: silver;
+        padding: 1%;
+        width: 80%;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        align-self: center;
+        justify-self: center;
+        text-decoration: none;
+        color: black;
+        border-radius: 20px;
+        border: 2px solid;
+    }
+    .bottomnav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 18px 0;
+    z-index: 1000;
+    display: none;
+}
+
+.bottomnav a {
+    color: grey;
+    text-decoration: none;
+    font-size: 16px;
+}
+body {
+    padding-bottom: 65px;
+}
+
+    @media (max-width: 800px)  {
+        .account{
+            width: 20%;
+        }
+        .nav{
+            display: none;
+        }
+        .bottomnav{
+            display: block;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: gainsboro;
+            border-top: 2px solid;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 18px 0;
+            z-index: 1000;
+        }
+        .bottomnav a{
+            color: black;
+        }
+    }
+    @media (max-width: 450px) {
+        .account{
+            width: 30% ;
+        }
+    }
+</style>
+<body>
+     <header>
+        <div class="logo">💻💻NOTAPPLE</div>
+
+        <div class="nav">
+            <a href="index.html">HOME</a>
+            <a style="color: orangered;"  href="PRODUCT.html">PRODUCT</a>
+            <a href="ABOUTUS.html">ABOUT US</a>
+        </div>
+            <a class="account" href="ACCOUNT.html">ACCOUNT</a>
+    </header>
+
+    <div class="macbookneo">
+        <img src="Macbookneo-transparent.png" alt="">
+        <br>
+        <br>
+        <p>
+            <b>💻 INTRODUCING THE MACBOOK NEO!</b>
+            <br>
+                Experience the perfect combination of style, performance and portability with the all-new Apple MacBook Neo!
+            <br>
+                <b>✨ Key Specifications:</b>
+            <br>
+                Processor: Apple A18 Pro chip
+            <br>
+                Display: 13-inch Liquid Retina Display
+            <br>
+                Memory: 8GB Unified RAM
+            <br>
+                Storage: 256GB / 512GB SSD
+            <br>
+                Camera: 1080p FaceTime HD
+            <br>
+                Battery: Up to 16 hours
+            <br>
+                Operating System: macOS Tahoe
+            <br>
+                Connectivity: Wi-Fi 6E, Bluetooth 6 and USB-C
+            <br>
+                Colours: Silver, Blush, Citrus and Indigo
+            <br>
+                Weight: 1.23kg
+            <br>
+            <br>
+                <b>Starting from €699!</b>
+            <br>
+            <br>
+                <a href="">Get One</a>
+        </p>
+    </div>
+
+    <div class="iphone">
+        <img src="images.jpg" alt="">
+        <br>
+        <p>
+            <b>📱 INTRODUCING THE ALL-NEW iPHONE 17e!</b>
+            <br>
+                Experience Apple's latest technology with the iPhone 17e. Powerful performance, stunning photography and a beautiful design, all in one device!
+            <br>
+                <b>✨ Key Specifications:</b>
+                <br>
+                Processor:** Apple A19 chip
+                <br>
+                Display: 6.1-inch Super Retina XDR OLED
+                <br>
+                Storage: 256GB / 512GB
+                <br>
+                Main Camera: 48MP Fusion Camera with 2x Telephoto
+                <br>
+                Front Camera: 12MP TrueDepth
+                <br>
+                Video: 4K Dolby Vision at up to 60fps
+                <br>
+                Security: Face ID
+                <br>
+                Battery: All-day battery life
+                <br>
+                Charging: USB-C, MagSafe and Qi2 wireless charging
+                <br>
+                Connectivity: 5G, Wi-Fi 6 and Bluetooth 5.3
+                <br>
+                Water Resistance: IP68
+                <br>
+                Operating System: iOS 26
+                <br>
+                Colours: Black, White and Soft Pink
+                <br>
+                Weight: 170g
+                <br>
+                <br>
+               <b>Starting from €879!</b> 
+                <br>
+                <br>
+                <a href="">Get One</a>
+        </p>
+    </div>
+
+     <div class="bottomnav">
+            <a  href="index.html">HOME</a>
+            <a style="color: orangered;" href="PRODUCT.html">PRODUCT</a>
+            <a href="ABOUTUS.html">ABOUT US</a>
+        </div>
+</body>
+</html>
